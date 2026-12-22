@@ -1,4 +1,4 @@
-"""Reproduce the course results and run the independent extension."""
+"""Reproduce the course results and run the individual extension."""
 
 # Import the small analysis modules and statistical diagnostics.
 import json
